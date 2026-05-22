@@ -1,0 +1,13 @@
+#include <stdio.h>
+#include <string.h>
+int main() {
+    char ch[]={"computer"};
+    int i;
+    for(i=0;i<8;i++) {
+        printf("%c",ch[i]);
+    }
+    printf("\n");
+    printf("数组ch的大小为：%d\n",sizeof(ch)/sizeof(char));
+    printf("字符串的长度为%d\n",strlen(ch));
+    return 0;
+}
